@@ -1,0 +1,25 @@
+{
+  "$schema": "../icon.schema.json",
+  "contributors": [
+    "$extends:tag",
+    "cr7pt0gr4ph7"
+  ],
+  "use-cases": [
+    "Filtering a list to show only untagged items",
+    "Clearing all labels from an item in an editor",
+    "Indicating that labeling is turned off in settings",
+    "Marking products excluded from a promotion or sale"
+  ],
+  "tags": [
+    "$extends:tag",
+    "$group:off",
+    "untag",
+    "untagged",
+    "unlabel",
+    "unlabeled",
+    "unmark"
+  ],
+  "categories": [
+    "$extends:tag"
+  ]
+}
