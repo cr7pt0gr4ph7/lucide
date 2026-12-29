@@ -1,0 +1,16 @@
+{
+  "$schema": "../icon.schema.json",
+  "contributors": [
+    "cr7pt0gr4ph7",
+    "ericfennis",
+    "karsa-mistmere"
+  ],
+  "use-cases": [],
+  "tags": [
+    "$extends:folder-open",
+    "$group:off"
+  ],
+  "categories": [
+    "$extends:folder-open"
+  ]
+}

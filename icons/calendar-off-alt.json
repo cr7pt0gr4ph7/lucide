@@ -1,0 +1,16 @@
+{
+  "$schema": "../icon.schema.json",
+  "contributors": [
+    "cr7pt0gr4ph7",
+    "colebemis",
+    "ericfennis"
+  ],
+  "use-cases": [],
+  "tags": [
+    "$extends:calendar",
+    "$group:off"
+  ],
+  "categories": [
+    "$extends:calendar"
+  ]
+}
