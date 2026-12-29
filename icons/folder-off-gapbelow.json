@@ -2,15 +2,17 @@
   "$schema": "../icon.schema.json",
   "contributors": [
     "cr7pt0gr4ph7",
+    "colebemis",
+    "csandman",
     "ericfennis",
     "karsa-mistmere"
   ],
   "use-cases": [],
   "tags": [
-    "$extends:folder-open",
+    "$extends:folder",
     "$group:off"
   ],
   "categories": [
-    "$extends:folder-open"
+    "$extends:folder"
   ]
 }
