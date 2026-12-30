@@ -1,0 +1,22 @@
+{
+  "$schema": "../icon.schema.json",
+  "contributors": [
+    "$extends:hash",
+    "cr7pt0gr4ph7"
+  ],
+  "use-cases": [
+    "Hiding line or row numbers in an editor",
+    "Indicating that automatic numbering is turned off",
+    "Marking a chat channel as disabled or unavailable",
+    "Excluding hashtags from a post or search"
+  ],
+  "tags": [
+    "$extends:hash",
+    "$group:off",
+    "unnumbered",
+    "channel"
+  ],
+  "categories": [
+    "$extends:hash"
+  ]
+}
