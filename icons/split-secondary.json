@@ -1,0 +1,23 @@
+{
+  "$schema": "../icon.schema.json",
+  "contributors": [
+    "karsa-mistmere",
+    "ericfennis",
+    "cr7pt0gr4ph7"
+  ],
+  "use-cases": [],
+  "tags": [
+    "$group:direction-up-right",
+    "break",
+    "divide",
+    "separate",
+    "branch",
+    "diverge",
+    "fork",
+    "path"
+  ],
+  "categories": [
+    "development",
+    "arrows"
+  ]
+}
