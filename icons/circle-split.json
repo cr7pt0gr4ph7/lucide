@@ -1,0 +1,22 @@
+{
+  "$schema": "../icon.schema.json",
+  "contributors": [
+    "$extends:split",
+    "cr7pt0gr4ph7"
+  ],
+  "use-cases": [
+    "Marking a decision or branching step in a workflow editor",
+    "Splitting a payment, order or task into several parts",
+    "Showing that traffic is divided between two routes or variants"
+  ],
+  "tags": [
+    "$extends:split",
+    "fork",
+    "diverge",
+    "decision",
+    "button"
+  ],
+  "categories": [
+    "$extends:split"
+  ]
+}
