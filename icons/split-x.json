@@ -1,0 +1,16 @@
+{
+  "$schema": "../icon.schema.json",
+  "contributors": [
+    "cr7pt0gr4ph7"
+  ],
+  "use-cases": [],
+  "tags": [
+    "$extends:split",
+    "$group:x",
+    "rejected",
+    "ruled out"
+  ],
+  "categories": [
+    "$extends:split"
+  ]
+}
