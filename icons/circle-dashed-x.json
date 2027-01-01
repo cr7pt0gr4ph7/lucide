@@ -1,0 +1,29 @@
+{
+  "$schema": "../icon.schema.json",
+  "contributors": [
+    "colebemis",
+    "ericfennis",
+    "danielbayley",
+    "jguddas",
+    "cr7pt0gr4ph7"
+  ],
+  "use-cases": [
+    "Discarding a draft before it is published",
+    "Marking pending requests that were declined",
+    "Indicating a scheduled task was cancelled before it started",
+    "Showing optional checks that failed without blocking a merge"
+  ],
+  "tags": [
+    "$extends:circle-dashed",
+    "$group:x",
+    "withdrawn",
+    "skipped",
+    "schedule",
+    "request",
+    "review"
+  ],
+  "categories": [
+    "$extends:circle-dashed",
+    "notifications"
+  ]
+}
